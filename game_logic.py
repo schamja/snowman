@@ -12,7 +12,7 @@ def greet_user():
       Begrüßt den Spieler und erklärt kurz die Spielregeln.
     """
     print("\n Willkommen bei Snowman Meltdown! \n")
-    print("Errate das geheime Wort, bevor der Schneemann vollständig schmilzt!\n")
+    print("Errate das geheim Wort, bevor der Schneemann vollständig schmilzt!\n")
 
 
 # ----------------------------
