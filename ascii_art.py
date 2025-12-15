@@ -1,6 +1,9 @@
 # ascii_art.py
 
-# Mehr Phasen für einen sanfteren Schmelz-Effekt
+# ascii_art.py
+# Enthält die ASCII-Art-Stufen für Snowman Meltdown
+# Jede Stufe repräsentiert den Zustand des Schneemanns,
+# abhängig davon, wie viele falsche Versuche der Spieler bereits hatte.
 STAGES = [
     """
       ___  
